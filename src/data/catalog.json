@@ -1,0 +1,632 @@
+[
+  {
+    "id": "lg-oled-77g4",
+    "name": "LG 올레드 evo 벽걸이 TV (77형)",
+    "brand": "LG전자",
+    "modelCode": "OLED77G4KNA / G5KNA",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-oled-77g4.glb",
+    "sizeMm": { "w": 1712, "d": 25, "h": 982 },
+    "elevationMm": 900,
+    "clearanceMm": {
+      "front": 300
+    },
+    "color": "#1e293b",
+    "description": "LG전자 공식 규격 · 갤러리 디자인 초슬림 벽걸이 TV (24.8mm, 기본 설치높이 900mm)"
+  },
+  {
+    "id": "lg-nano-86nano80aea",
+    "name": "LG 나노셀 AI 벽걸이 TV (86형)",
+    "brand": "LG전자",
+    "modelCode": "86NANO80AEA (벽걸이형)",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-nano-86nano80aea.glb",
+    "sizeMm": { "w": 1927, "d": 60, "h": 1104 },
+    "elevationMm": 850,
+    "clearanceMm": {
+      "front": 300
+    },
+    "color": "#1e293b",
+    "description": "LG전자 공식 규격 · 나노셀 AI 4K 86형 벽걸이 TV (스탠드 제외 1,927 × 1,104 × 59.9 mm, VESA 600×400, 45.2kg, 기본 설치높이 850mm)"
+  },
+  {
+    "id": "mobile-tv-55",
+    "name": "55인치 이동식 스탠드 TV (원형 거치대)",
+    "brand": "이동식 TV",
+    "modelCode": "55형 TV + Ø500 이동식 스탠드 (ST85W1)",
+    "category": "appliance",
+    "modelPath": "/models/appliances/mobile-tv-55.glb",
+    "sizeMm": { "w": 1230, "d": 500, "h": 1440 },
+    "clearanceMm": {
+      "front": 300
+    },
+    "color": "#efede8",
+    "description": "55인치 초슬림 4K TV + 화이트 이동식 원형 거치대 결합형 (전체 1,230 × 500 × 1,440 mm · Ø500 바퀴 베이스·Ø60 폴·Ø300 중간 선반·VESA 664×440 브래킷·후면 멀티탭 수납 바스켓)"
+  },
+  {
+    "id": "lg-monitor-32u700b",
+    "name": "LG 울트라HD 32인치 모니터 (32U700B)",
+    "brand": "LG전자",
+    "modelCode": "32U700B (바닥/책상 위 자동 배치)",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-monitor-32u700b.glb",
+    "sizeMm": { "w": 714, "d": 256, "h": 500 },
+    "elevationMm": 0,
+    "surfaceMount": "desk",
+    "color": "#1c1f24",
+    "description": "LG전자 공식 규격 · 32형(80cm) 울트라HD 4K 모니터 · 책상 위로 이동 시 상판 높이에 자동 거치, 바닥에서는 0mm 배치 (가로 713.9 × 두께 256 × 높이 444~524 mm)"
+  },
+  {
+    "id": "lg-monitor-24g4",
+    "name": "LG울트라기어 게이밍 모니터 24인치 G4",
+    "brand": "LG전자",
+    "modelCode": "24G4 (바닥/책상 위 자동 배치)",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-monitor-24g4.glb",
+    "sizeMm": { "w": 539, "d": 220, "h": 410 },
+    "elevationMm": 0,
+    "surfaceMount": "desk",
+    "color": "#1a1d22",
+    "description": "LG전자 공식 규격 · 24형(60.4cm) 울트라기어 게이밍 모니터 · 책상 위로 이동 시 상판 높이에 자동 거치, 바닥에서는 0mm 배치 (가로 539.3 × 두께 220 × 높이 346.9~426.9 mm)"
+  },
+  {
+    "id": "lg-dios-fridge-4d",
+    "name": "LG 디오스 오브제 4도어 냉장고 (870L)",
+    "brand": "LG전자",
+    "modelCode": "T875 / M875 시리즈",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-dios-fridge-4d.glb",
+    "sizeMm": { "w": 914, "d": 918, "h": 1787 },
+    "clearanceMm": {
+      "front": 550,
+      "back": 50,
+      "left": 50,
+      "right": 50
+    },
+    "color": "#e7e2d8",
+    "description": "LG전자 공식 규격 · 노크온 매직스페이스 4도어 냉장고 (870L)"
+  },
+  {
+    "id": "lg-dios-kimchi-4d",
+    "name": "LG 디오스 오브제 김치톡톡 (491L)",
+    "brand": "LG전자",
+    "modelCode": "Z494 시리즈",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-dios-kimchi-4d.glb",
+    "sizeMm": { "w": 835, "d": 838, "h": 1860 },
+    "clearanceMm": {
+      "front": 500,
+      "back": 50,
+      "left": 30,
+      "right": 30
+    },
+    "color": "#ebe7df",
+    "description": "LG전자 공식 규격 · 4도어 스탠드형 김치냉장고 (491L)"
+  },
+  {
+    "id": "lg-dios-dishwasher",
+    "name": "LG 디오스 오브제 식기세척기 (14인용)",
+    "brand": "LG전자",
+    "modelCode": "DUB / DUE 시리즈",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-dios-dishwasher.glb",
+    "sizeMm": { "w": 598, "d": 567, "h": 815 },
+    "clearanceMm": {
+      "front": 650,
+      "back": 30
+    },
+    "color": "#e5dfd5",
+    "description": "LG전자 공식 규격 · 14인용 빌트인 식기세척기 (정면 도어 개폐 650mm 여유)"
+  },
+  {
+    "id": "lg-tromm-washer-25",
+    "name": "LG 트롬 오브제 세탁기 (25kg)",
+    "brand": "LG전자",
+    "modelCode": "FX25 / F25 시리즈",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-tromm-washer-25.glb",
+    "sizeMm": { "w": 700, "d": 830, "h": 990 },
+    "clearanceMm": {
+      "front": 580,
+      "back": 100,
+      "left": 20,
+      "right": 20
+    },
+    "color": "#e8e3da",
+    "description": "LG전자 공식 규격 · 트롬 25kg 드럼세탁기 (도어 열림 시 전체 깊이 1,410mm)"
+  },
+  {
+    "id": "lg-tromm-dryer-22",
+    "name": "LG 트롬 오브제 건조기 (22kg)",
+    "brand": "LG전자",
+    "modelCode": "RD22 시리즈",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-tromm-dryer-22.glb",
+    "sizeMm": { "w": 700, "d": 820, "h": 990 },
+    "clearanceMm": {
+      "front": 520,
+      "back": 80,
+      "left": 20,
+      "right": 20
+    },
+    "color": "#dce2df",
+    "description": "LG전자 공식 규격 · 트롬 22kg 건조기 (세탁기 위 직렬 설치 시 Y=990mm)"
+  },
+  {
+    "id": "lg-styler-5",
+    "name": "LG 스타일러 오브제 (5벌+바지1)",
+    "brand": "LG전자",
+    "modelCode": "SC5 / S5 시리즈",
+    "category": "appliance",
+    "modelPath": "/models/appliances/lg-styler-5.glb",
+    "sizeMm": { "w": 600, "d": 605, "h": 1960 },
+    "clearanceMm": {
+      "front": 585,
+      "back": 50,
+      "left": 30,
+      "right": 30
+    },
+    "color": "#27323f",
+    "description": "LG전자 공식 규격 · 의류관리기 5벌+바지1 (도어 열림 시 전체 깊이 1,190mm)"
+  },
+  {
+    "id": "hanssem-bed-king",
+    "name": "한샘 유로 호텔침대 킹 (K)",
+    "brand": "한샘몰",
+    "modelCode": "EURO Hotel K (매트리스 1650×2000)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-bed-king.glb",
+    "sizeMm": { "w": 1750, "d": 2140, "h": 1080 },
+    "clearanceMm": {
+      "front": 600,
+      "left": 600,
+      "right": 600
+    },
+    "color": "#bfb5a8",
+    "description": "한샘몰 표준 킹(K) 침대 프레임 외경 · 패브릭 헤드보드 + 매트리스·침구"
+  },
+  {
+    "id": "hanssem-bed-queen",
+    "name": "한샘 유로 호텔침대 퀸 (Q)",
+    "brand": "한샘몰",
+    "modelCode": "EURO Hotel Q (매트리스 1500×2000)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-bed-queen.glb",
+    "sizeMm": { "w": 1600, "d": 2140, "h": 1080 },
+    "clearanceMm": {
+      "front": 600,
+      "left": 500,
+      "right": 500
+    },
+    "color": "#cfc7bc",
+    "description": "한샘몰 표준 퀸(Q) 침대 프레임 외경 · 패브릭 헤드보드 + 매트리스·침구"
+  },
+  {
+    "id": "hanssem-bed-single",
+    "name": "한샘 조이 싱글 침대 (S)",
+    "brand": "한샘몰",
+    "modelCode": "JOY Single S (매트리스 1000×2000)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-bed-single.glb",
+    "sizeMm": { "w": 1080, "d": 2100, "h": 980 },
+    "clearanceMm": {
+      "front": 500,
+      "left": 450,
+      "right": 450
+    },
+    "color": "#e5ddd2",
+    "description": "한샘몰 1인용 싱글(S) 침대 프레임 외경 · 자녀방/서재용"
+  },
+  {
+    "id": "hanssem-close-bed-ss",
+    "name": "한샘 클로즈 LED 수납 침대 슈퍼싱글 (SS)",
+    "brand": "한샘몰",
+    "modelCode": "CLOSE LED SS + 밸런스 매트리스 (1091699)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-close-bed-ss.glb",
+    "sizeMm": { "w": 1160, "d": 2189, "h": 1012 },
+    "clearanceMm": {
+      "front": 550,
+      "left": 500,
+      "right": 500
+    },
+    "color": "#e9e5dd",
+    "description": "한샘몰 클로즈 LED 무드조명·USB 수납 슈퍼싱글(SS) 침대 + 밸런스 매트리스 (1,160 × 2,189 × 1,012 mm, goods/1091699)"
+  },
+  {
+    "id": "hanssem-close-bed-q",
+    "name": "한샘 클로즈 LED 수납 침대 퀸 (Q)",
+    "brand": "한샘몰",
+    "modelCode": "CLOSE LED Q + 밸런스 매트리스 (1091700)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-close-bed-q.glb",
+    "sizeMm": { "w": 1650, "d": 2189, "h": 1012 },
+    "clearanceMm": {
+      "front": 600,
+      "left": 550,
+      "right": 550
+    },
+    "color": "#e9e5dd",
+    "description": "한샘몰 클로즈 LED 무드조명·USB 수납 Q/K 공용 프레임 + 밸런스 퀸(Q 1500) 매트리스 (1,650 × 2,189 × 1,012 mm, goods/1091700)"
+  },
+  {
+    "id": "hanssem-close-bed-k",
+    "name": "한샘 클로즈 LED 수납 침대 킹 (K)",
+    "brand": "한샘몰",
+    "modelCode": "CLOSE LED K + 밸런스 매트리스 (1091700)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-close-bed-k.glb",
+    "sizeMm": { "w": 1650, "d": 2189, "h": 1012 },
+    "clearanceMm": {
+      "front": 600,
+      "left": 600,
+      "right": 600
+    },
+    "color": "#e9e5dd",
+    "description": "한샘몰 클로즈 LED 무드조명·USB 수납 Q/K 공용 프레임 + 밸런스 킹(K 1650) 매트리스 (1,650 × 2,189 × 1,012 mm, goods/1091700)"
+  },
+  {
+    "id": "hanssem-sofa-4p",
+    "name": "한샘 바흐/스위브 4인 소파",
+    "brand": "한샘몰",
+    "modelCode": "BACH 702 / SWIV 4P",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-sofa-4p.glb",
+    "sizeMm": { "w": 3100, "d": 1020, "h": 920 },
+    "clearanceMm": {
+      "front": 600
+    },
+    "color": "#c5bdb2",
+    "description": "한샘몰 4인용 크리모 패브릭 스윙 소파 (34~40평형대 거실 표준 3,100mm)"
+  },
+  {
+    "id": "hanssem-emma-comfort-4p",
+    "name": "한샘 엠마 컴포트 천연가죽 소파 4인",
+    "brand": "한샘몰",
+    "modelCode": "EMMA Comfort 4P (799220)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-emma-comfort-4p.glb",
+    "sizeMm": { "w": 2680, "d": 950, "h": 890 },
+    "clearanceMm": {
+      "front": 600
+    },
+    "color": "#bdb7ae",
+    "description": "한샘몰 엠마 컴포트 천연가죽 4인 소파 · 베개형 팔걸이 + 2단 등쿠션 + 150mm 스틸 다리 (goods/799220)"
+  },
+  {
+    "id": "hanssem-traum-lato-1p",
+    "name": "한샘 MVME 트라움 라토 1인 전동 리클라이너",
+    "brand": "한샘몰",
+    "modelCode": "MVME TRAUM LATO 1P (958513)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-traum-lato-1p.glb",
+    "sizeMm": { "w": 730, "d": 860, "h": 1170 },
+    "clearanceMm": {
+      "front": 550,
+      "back": 250
+    },
+    "color": "#bfbcb7",
+    "description": "한샘몰 MVME 트라움 라토 천연가죽 1인 전동 리클라이너 · 하이백 + 블랙 4발 회전 베이스 + 전동 버튼 (goods/958513)"
+  },
+  {
+    "id": "hanssem-tv-cabinet-2000",
+    "name": "한샘 유로 503 파사드 거실장 (2000)",
+    "brand": "한샘몰",
+    "modelCode": "EURO 503 2000",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-tv-cabinet-2000.glb",
+    "sizeMm": { "w": 2000, "d": 420, "h": 480 },
+    "clearanceMm": {
+      "front": 400
+    },
+    "color": "#e7e2da",
+    "description": "한샘몰 유로 503 와이드 2000 거실장 (중앙 기기 수납 + 좌우 서랍)"
+  },
+  {
+    "id": "hanssem-sofa-table",
+    "name": "한샘 유로 큐브 소파 테이블",
+    "brand": "한샘몰",
+    "modelCode": "EURO CUBE 1200",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-sofa-table.glb",
+    "sizeMm": { "w": 1192, "d": 592, "h": 331 },
+    "clearanceMm": {
+      "front": 300,
+      "back": 300
+    },
+    "color": "#b08968",
+    "description": "한샘몰 유로 큐브 거실 소파 테이블 (1,192 × 592 × 331 mm)"
+  },
+  {
+    "id": "hanssem-dining-table-6p",
+    "name": "한샘 유로 503 디아고 6인 세라믹 식탁",
+    "brand": "한샘몰",
+    "modelCode": "EURO 503 Diago 1800",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-dining-table-6p.glb",
+    "sizeMm": { "w": 1800, "d": 850, "h": 750 },
+    "clearanceMm": {
+      "front": 700,
+      "back": 700,
+      "left": 600,
+      "right": 600
+    },
+    "color": "#f2efe9",
+    "description": "한샘몰 12T 포세린 통세라믹 6인 식탁 (1,800 × 850 × 750 mm)"
+  },
+  {
+    "id": "hanssem-dining-chair",
+    "name": "한샘 도노 컴피 식탁 의자",
+    "brand": "한샘몰",
+    "modelCode": "DONO Comfy Chair",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-dining-chair.glb",
+    "sizeMm": { "w": 460, "d": 530, "h": 770 },
+    "clearanceMm": {
+      "back": 350
+    },
+    "color": "#dfd7cb",
+    "description": "한샘몰 도노 컴피 식탁 의자 · 오트밀 패브릭 라운드 등받이 + 사선 스틸 다리"
+  },
+  {
+    "id": "dining-table-6p-marble",
+    "name": "화이트 마블 6인 세라믹 식탁 (1800)",
+    "brand": "모던 세라믹",
+    "modelCode": "White Marble 6P 1800",
+    "category": "furniture",
+    "modelPath": "/models/furniture/dining-table-6p-marble.glb",
+    "sizeMm": { "w": 1800, "d": 780, "h": 740 },
+    "clearanceMm": {
+      "front": 700,
+      "back": 700,
+      "left": 600,
+      "right": 600
+    },
+    "color": "#f4f1ea",
+    "description": "화이트 마블 12T 포세린 세라믹 6인 식탁 · 10R 라운드 모서리 + 테이퍼드 스틸 다리 (1,800 × 780 × 740 mm)"
+  },
+  {
+    "id": "dining-chair-ivory",
+    "name": "모던 아이보리 식탁 의자",
+    "brand": "모던 세라믹",
+    "modelCode": "Ivory Dining Chair",
+    "category": "furniture",
+    "modelPath": "/models/furniture/dining-chair-ivory.glb",
+    "sizeMm": { "w": 455, "d": 530, "h": 840 },
+    "clearanceMm": {
+      "back": 350
+    },
+    "color": "#e6e2d8",
+    "description": "크림 아이보리 하이백 식탁 의자 · 곡면 등받이 + Ø20mm 웜 베이지 스틸 다리 (455 × 530 × 840 mm)"
+  },
+  {
+    "id": "hanssem-bookshelf-800-3row",
+    "name": "한샘 티오 6단 책장 · 세로 3칸 (800×350)",
+    "brand": "한샘몰",
+    "modelCode": "TO 6-Tier 800×350 (세로 3칸)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-bookshelf-800-3col.glb",
+    "sizeMm": { "w": 800, "d": 350, "h": 2154 },
+    "clearanceMm": {
+      "front": 400
+    },
+    "color": "#f5f2ec",
+    "description": "한샘몰 티오 6단 높은 책장(2,154mm) · 세로 3칸 × 6단 빌트인급 수납"
+  },
+  {
+    "id": "hanssem-bookshelf-500-2row",
+    "name": "한샘 티오 6단 책장 · 세로 2칸 (500×350)",
+    "brand": "한샘몰",
+    "modelCode": "TO 6-Tier 500×350 (세로 2칸)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-bookshelf-500-2col.glb",
+    "sizeMm": { "w": 500, "d": 350, "h": 2154 },
+    "clearanceMm": {
+      "front": 400
+    },
+    "color": "#f5f2ec",
+    "description": "한샘몰 티오 6단 높은 책장(2,154mm) · 세로 2칸 × 6단 슬림 수납"
+  },
+  {
+    "id": "hanssem-computer-desk",
+    "name": "한샘 플렉스Z 컴퓨터 책상 (1400×800)",
+    "brand": "한샘몰",
+    "modelCode": "FLEX Z D80 1400",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-computer-desk.glb",
+    "sizeMm": { "w": 1400, "d": 800, "h": 740 },
+    "clearanceMm": {
+      "front": 800
+    },
+    "color": "#e5ded3",
+    "description": "한샘몰 플렉스Z 800mm 광폭 컴퓨터 책상 · 배선홀 및 하부 멀티탭 트레이"
+  },
+  {
+    "id": "hanssem-computer-chair",
+    "name": "한샘 메쉬 컴퓨터 의자 (회전형)",
+    "brand": "한샘몰",
+    "modelCode": "HANSSEM Mesh Swivel",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-computer-chair.glb",
+    "sizeMm": { "w": 610, "d": 610, "h": 980 },
+    "clearanceMm": {
+      "back": 350
+    },
+    "color": "#475569",
+    "description": "한샘몰 인체공학 메쉬 회전형 컴퓨터 의자 · 헤드레스트 + 5발 캐스터"
+  },
+  {
+    "id": "hanssem-desk-1400",
+    "name": "한샘 조이A 책상 (1400)",
+    "brand": "한샘몰",
+    "modelCode": "JOY-A 1400",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-desk-1400.glb",
+    "sizeMm": { "w": 1400, "d": 600, "h": 720 },
+    "clearanceMm": {
+      "front": 800
+    },
+    "color": "#e6d5c1",
+    "description": "한샘몰 1400 책상 (1,400 × 600 × 720 mm · 이동 서랍장 포함)"
+  },
+  {
+    "id": "hanssem-screen-desk-1400",
+    "name": "한샘 조이A 스크린데스크 (1400)",
+    "brand": "한샘몰",
+    "modelCode": "JOY-A Screen Desk 140 (goods/1126243 시리즈)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/hanssem-screen-desk-1400.glb",
+    "sizeMm": { "w": 1395, "d": 795, "h": 1409 },
+    "clearanceMm": {
+      "front": 800
+    },
+    "color": "#f1efe9",
+    "description": "한샘몰 조이A 스크린데스크 140 (1,395 × 795 × 1,409 mm · 상판 높이 720mm · 타공 철제 스크린·상단 LED 조명 선반·미니 서랍·콘센트/USB/조광 다이얼·하부 멀티탭 정리함)"
+  },
+  {
+    "id": "wardrobe-system",
+    "name": "붙박이장 / 시스템 옷장 (2400)",
+    "brand": "한샘몰",
+    "modelCode": "EURO Built-in 2400",
+    "category": "furniture",
+    "modelPath": "/models/furniture/wardrobe.glb",
+    "sizeMm": { "w": 2400, "d": 620, "h": 2200 },
+    "clearanceMm": {
+      "front": 650
+    },
+    "color": "#f3f0ea",
+    "description": "4도어 붙박이장 (여닫이 도어 정면 650mm 여유 공간 필요)"
+  },
+  {
+    "id": "garmin-tacx-neo-2t",
+    "name": "Garmin Tacx NEO 2T 스마트 트레이너",
+    "brand": "Garmin",
+    "modelCode": "Tacx NEO 2T Smart",
+    "category": "appliance",
+    "modelPath": "/models/furniture/garmin-tacx-neo-2t.glb",
+    "sizeMm": { "w": 575, "d": 750, "h": 550 },
+    "clearanceMm": {
+      "front": 300,
+      "left": 300,
+      "right": 300
+    },
+    "color": "#06b6d4",
+    "description": "Garmin 공식 규격 · 다이렉트 드라이브 스마트 로라 (575 × 750 × 550 mm)"
+  },
+  {
+    "id": "specialized-tarmac-sl7",
+    "name": "Specialized Tarmac SL7 로드바이크 (54)",
+    "brand": "Specialized",
+    "modelCode": "Tarmac SL7 (Size 54 · WB 978mm)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/specialized-tarmac-sl7.glb",
+    "sizeMm": { "w": 420, "d": 1660, "h": 950 },
+    "clearanceMm": {
+      "left": 350,
+      "right": 350
+    },
+    "color": "#e11d48",
+    "description": "Specialized 공식 지오메트리(Size 54) · FACT 10r 카본 프레임 + 420mm 드롭바"
+  },
+  {
+    "id": "tacx-tarmac-combo",
+    "name": "Tacx NEO 2T + Tarmac SL7 인도어 세트",
+    "brand": "Garmin × Specialized",
+    "modelCode": "NEO 2T + Tarmac SL7 Mounted",
+    "category": "appliance",
+    "modelPath": "/models/furniture/tacx-tarmac-combo.glb",
+    "sizeMm": { "w": 575, "d": 1680, "h": 980 },
+    "clearanceMm": {
+      "front": 500,
+      "back": 300,
+      "left": 450,
+      "right": 450
+    },
+    "color": "#0f172a",
+    "description": "Tacx NEO 2T에 Tarmac SL7 거치 + 앞바퀴 라이저 블록 포함 인도어 사이클링 세트"
+  },
+  {
+    "id": "art-frame-abstract-wide",
+    "name": "벽걸이 대형 추상화 우드 액자 (1200×800)",
+    "brand": "인테리어 소품",
+    "modelCode": "Wall Art · Abstract Wide",
+    "category": "furniture",
+    "modelPath": "/models/furniture/art-frame-abstract-wide.glb",
+    "sizeMm": { "w": 1200, "d": 35, "h": 800 },
+    "elevationMm": 1180,
+    "color": "#c26d4a",
+    "description": "거실 소파 위·아트월 벽면 장식용 가로형 대형 추상화 액자 (기본 설치높이 1,180mm)"
+  },
+  {
+    "id": "art-frame-botanical-tall",
+    "name": "벽걸이 보태니컬 우드 액자 (600×800)",
+    "brand": "인테리어 소품",
+    "modelCode": "Wall Art · Botanical Tall",
+    "category": "furniture",
+    "modelPath": "/models/furniture/art-frame-botanical-tall.glb",
+    "sizeMm": { "w": 600, "d": 30, "h": 800 },
+    "elevationMm": 1220,
+    "color": "#588157",
+    "description": "침실·복도·식당 벽면용 세로형 보태니컬 캔버스 액자 (기본 설치높이 1,220mm)"
+  },
+  {
+    "id": "art-frame-minimal-square",
+    "name": "벽걸이 미니멀 스퀘어 액자 (700×700)",
+    "brand": "인테리어 소품",
+    "modelCode": "Wall Art · Minimal Square",
+    "category": "furniture",
+    "modelPath": "/models/furniture/art-frame-minimal-square.glb",
+    "sizeMm": { "w": 700, "d": 30, "h": 700 },
+    "elevationMm": 1250,
+    "color": "#334155",
+    "description": "알파룸·현관 복도용 정사각 블랙 프레임 미니멀 액자 (기본 설치높이 1,250mm)"
+  },
+  {
+    "id": "art-frame-triptych",
+    "name": "벽걸이 3연작 파노라마 액자 세트 (1500×650)",
+    "brand": "인테리어 소품",
+    "modelCode": "Wall Art · 3-Piece Triptych",
+    "category": "furniture",
+    "modelPath": "/models/furniture/art-frame-triptych.glb",
+    "sizeMm": { "w": 1500, "d": 30, "h": 650 },
+    "elevationMm": 1250,
+    "color": "#2a9d8f",
+    "description": "거실·다이닝 벽면용 3분할 파노라마 갤러리 액자 세트 (기본 설치높이 1,250mm)"
+  },
+  {
+    "id": "yamaha-clp-825",
+    "name": "야마하 클라비노바 디지털 피아노 (CLP-825)",
+    "brand": "Yamaha",
+    "modelCode": "Clavinova CLP-825R (다크 로즈우드)",
+    "category": "furniture",
+    "modelPath": "/models/furniture/yamaha-clp-825.glb",
+    "sizeMm": { "w": 1400, "d": 700, "h": 1000 },
+    "clearanceMm": {
+      "front": 600
+    },
+    "color": "#3b2a28",
+    "description": "야마하 클라비노바 CLP-825 다크 로즈우드 · 88건반 + 3페달 + 악보대 (1,400 × 700 × 1,000 mm)"
+  },
+  {
+    "id": "ceragem-master-v6",
+    "name": "세라젬 마스터 V6 온열기기 (블랙)",
+    "brand": "CERAGEM",
+    "modelCode": "MASTER V6 (접힘 110cm · 펼침 195cm)",
+    "category": "appliance",
+    "modelPath": "/models/appliances/ceragem-master-v6.glb",
+    "sizeMm": { "w": 700, "d": 1100, "h": 430 },
+    "clearanceMm": {
+      "front": 850,
+      "left": 300,
+      "right": 300
+    },
+    "expandable": {
+      "partName": "Ceragem_Slide",
+      "extendZMm": 850,
+      "labelFolded": "접힘 (1,100mm)",
+      "labelExpanded": "펼침 (1,950mm)"
+    },
+    "color": "#1d2025",
+    "description": "세라젬 마스터 V6 블랙 · 접힘 700×1,100×430mm / 보기 모드에서 선택 후 클릭 시 1,950mm로 슬라이드 펼침"
+  }
+]

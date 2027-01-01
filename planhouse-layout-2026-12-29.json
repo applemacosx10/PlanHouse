@@ -1,0 +1,1833 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-29T03:34:54.537Z",
+  "room": {
+    "id": "apt-101b-expanded",
+    "name": "101B㎡ 단위세대 평면도 (확장형 · 17,200 × 12,600 mm)",
+    "widthMm": 17200,
+    "depthMm": 12600,
+    "ceilingHeightMm": 2350,
+    "floorplanImage": "/floorplans/101b-guide.jpg",
+    "floorplanOverlay": {
+      "image": "/floorplans/101b-guide.jpg",
+      "widthMm": 33430,
+      "depthMm": 23620,
+      "offsetXMm": 1440,
+      "offsetZMm": 610
+    },
+    "zones": [
+      {
+        "id": "zone-living",
+        "name": "거실",
+        "xMm": 4565,
+        "zMm": 2660,
+        "widthMm": 5400,
+        "depthMm": 5325,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-living-mid",
+        "name": "",
+        "xMm": 1825,
+        "zMm": 2040,
+        "widthMm": 2530,
+        "depthMm": 4085,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-kitchen",
+        "name": "주방/식당",
+        "xMm": -775,
+        "zMm": 3840,
+        "widthMm": 2865,
+        "depthMm": 4920,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-corridor",
+        "name": "복도",
+        "xMm": -1550,
+        "zMm": 688,
+        "widthMm": 10200,
+        "depthMm": 1385,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-bed2",
+        "name": "침실2",
+        "xMm": -6995,
+        "zMm": 3375,
+        "widthMm": 3210,
+        "depthMm": 3990,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-bed1",
+        "name": "침실1",
+        "xMm": -3798,
+        "zMm": 3375,
+        "widthMm": 3185,
+        "depthMm": 3990,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-master",
+        "name": "안방",
+        "xMm": 4852,
+        "zMm": -4345,
+        "widthMm": 3855,
+        "depthMm": 3910,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-dressroom",
+        "name": "드레스룸",
+        "xMm": 2160,
+        "zMm": -4980,
+        "widthMm": 1530,
+        "depthMm": 2640,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-alpha",
+        "name": "알파룸",
+        "xMm": 5725,
+        "zMm": -1198,
+        "widthMm": 3090,
+        "depthMm": 2385,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-alpha-hall",
+        "name": "",
+        "xMm": 3560,
+        "zMm": -1198,
+        "widthMm": 1240,
+        "depthMm": 2385,
+        "floorType": "wood"
+      },
+      {
+        "id": "zone-bath1",
+        "name": "욕실1",
+        "xMm": -3978,
+        "zMm": -880,
+        "widthMm": 2535,
+        "depthMm": 1750,
+        "floorType": "tile"
+      },
+      {
+        "id": "zone-entrance",
+        "name": "현관",
+        "xMm": -1358,
+        "zMm": -880,
+        "widthMm": 2705,
+        "depthMm": 1750,
+        "floorType": "tile"
+      },
+      {
+        "id": "zone-pantry",
+        "name": "팬트리",
+        "xMm": 940,
+        "zMm": -605,
+        "widthMm": 1890,
+        "depthMm": 1200,
+        "floorType": "tile"
+      },
+      {
+        "id": "zone-bath2",
+        "name": "욕실2",
+        "xMm": 2160,
+        "zMm": -2708,
+        "widthMm": 1530,
+        "depthMm": 1905,
+        "floorType": "tile"
+      },
+      {
+        "id": "zone-utility",
+        "name": "다용도실",
+        "xMm": 1925,
+        "zMm": 5190,
+        "widthMm": 2530,
+        "depthMm": 2220,
+        "floorType": "utility"
+      },
+      {
+        "id": "zone-balcony1",
+        "name": "발코니1",
+        "xMm": 7690,
+        "zMm": -3352,
+        "widthMm": 1820,
+        "depthMm": 1925,
+        "floorType": "balcony"
+      },
+      {
+        "id": "zone-ac-room",
+        "name": "실외기실",
+        "xMm": 7690,
+        "zMm": -5308,
+        "widthMm": 1820,
+        "depthMm": 1985,
+        "floorType": "utility"
+      }
+    ],
+    "builtIns": [
+      {
+        "id": "builtin-shoe-cabinet-u",
+        "label": "현관 좌측 신발 수납 공간 (1자형 외관 · 내부 ㄷ자 선반)",
+        "kind": "shoe-cabinet",
+        "xMm": -410,
+        "zMm": -900,
+        "widthMm": 670,
+        "depthMm": 1560,
+        "heightMm": 2250
+      },
+      {
+        "id": "builtin-fridge-overhead",
+        "label": "냉장고 2대 상부장 (2,050mm)",
+        "kind": "fridge-overhead",
+        "xMm": -1710,
+        "zMm": 2600,
+        "widthMm": 800,
+        "depthMm": 2050,
+        "heightMm": 420,
+        "elevationMm": 1930
+      },
+      {
+        "id": "builtin-kitchen-cooktop",
+        "label": "주방 가스레인지 조리대",
+        "kind": "kitchen-counter",
+        "xMm": -1760,
+        "zMm": 4550,
+        "widthMm": 700,
+        "depthMm": 1800,
+        "heightMm": 850,
+        "hasCooktop": true
+      },
+      {
+        "id": "builtin-kitchen-sink",
+        "label": "주방 수전 싱크대",
+        "kind": "kitchen-counter",
+        "xMm": -810,
+        "zMm": 5820,
+        "widthMm": 2600,
+        "depthMm": 750,
+        "heightMm": 850,
+        "hasSink": true
+      },
+      {
+        "id": "builtin-kitchen-island",
+        "label": "주방 아일랜드 식탁",
+        "kind": "kitchen-island",
+        "xMm": 120,
+        "zMm": 2950,
+        "widthMm": 820,
+        "depthMm": 2050,
+        "heightMm": 850
+      },
+      {
+        "id": "builtin-bath1-tub",
+        "label": "욕실1 대림바스 아크릴 욕조 (1500×750)",
+        "kind": "bathtub",
+        "modelPath": "/models/fixtures/daelim-bathtub-1500.glb",
+        "xMm": -4760,
+        "zMm": -865,
+        "widthMm": 750,
+        "depthMm": 1500,
+        "heightMm": 420,
+        "rotationDeg": 0
+      },
+      {
+        "id": "builtin-bath1-vanity",
+        "label": "욕실1 대림바스 반다리 세면기 (CL-310)",
+        "kind": "vanity",
+        "modelPath": "/models/fixtures/daelim-vanity-cl310.glb",
+        "xMm": -3950,
+        "zMm": -1430,
+        "widthMm": 530,
+        "depthMm": 420,
+        "heightMm": 820,
+        "rotationDeg": 0
+      },
+      {
+        "id": "builtin-bath1-toilet",
+        "label": "욕실1 대림바스 치마형 양변기 (CC-740)",
+        "kind": "toilet",
+        "modelPath": "/models/fixtures/daelim-toilet-cc740.glb",
+        "xMm": -3230,
+        "zMm": -1300,
+        "widthMm": 400,
+        "depthMm": 690,
+        "heightMm": 730,
+        "rotationDeg": 0
+      },
+      {
+        "id": "builtin-bath2-toilet",
+        "label": "욕실2 대림바스 치마형 양변기 (CC-740)",
+        "kind": "toilet",
+        "modelPath": "/models/fixtures/daelim-toilet-cc740.glb",
+        "xMm": 1860,
+        "zMm": -3260,
+        "widthMm": 400,
+        "depthMm": 690,
+        "heightMm": 730,
+        "rotationDeg": 90
+      },
+      {
+        "id": "builtin-bath2-vanity",
+        "label": "욕실2 대림바스 반다리 세면기 (CL-310)",
+        "kind": "vanity",
+        "modelPath": "/models/fixtures/daelim-vanity-cl310.glb",
+        "xMm": 1720,
+        "zMm": -2720,
+        "widthMm": 530,
+        "depthMm": 420,
+        "heightMm": 820,
+        "rotationDeg": 90
+      },
+      {
+        "id": "builtin-bath2-shower",
+        "label": "욕실2 샤워부스",
+        "kind": "shower-booth",
+        "xMm": 2170,
+        "zMm": -2120,
+        "widthMm": 1330,
+        "depthMm": 620,
+        "heightMm": 2100,
+        "rotationDeg": 0
+      },
+      {
+        "id": "builtin-dressroom-rack-north",
+        "label": "드레스룸 오픈형 옷걸이 (북측)",
+        "kind": "closet-rack",
+        "xMm": 2170,
+        "zMm": -5920,
+        "widthMm": 1330,
+        "depthMm": 520,
+        "heightMm": 2150,
+        "rotationDeg": 0
+      },
+      {
+        "id": "builtin-dressroom-rack-west",
+        "label": "드레스룸 오픈형 옷걸이 (서측)",
+        "kind": "closet-rack",
+        "xMm": 1765,
+        "zMm": -4720,
+        "widthMm": 1860,
+        "depthMm": 520,
+        "heightMm": 2150,
+        "rotationDeg": 90
+      }
+    ],
+    "walls": [
+      {
+        "id": "ext-north-dress-master",
+        "label": "북측 외벽 (드레스룸·안방·실외기실)",
+        "startMm": [
+          1395,
+          -6300
+        ],
+        "endMm": [
+          8600,
+          -6300
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-east-ac-top",
+        "label": "동측 외벽 (실외기실 상)",
+        "startMm": [
+          8600,
+          -6300
+        ],
+        "endMm": [
+          8600,
+          -5715
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-east-ac-window",
+        "label": "실외기실 루버창 (1.0×2.11)",
+        "startMm": [
+          8600,
+          -5715
+        ],
+        "endMm": [
+          8600,
+          -4715
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-east-ac-bal-pillar",
+        "label": "동측 외벽 (실외기실·발코니1 경계)",
+        "startMm": [
+          8600,
+          -4715
+        ],
+        "endMm": [
+          8600,
+          -4175
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-east-bal1-window",
+        "label": "발코니1 창호 (1.5×2.11)",
+        "startMm": [
+          8600,
+          -4175
+        ],
+        "endMm": [
+          8600,
+          -2675
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-east-bal1-bottom",
+        "label": "발코니1 남측 벽체",
+        "startMm": [
+          8600,
+          -2675
+        ],
+        "endMm": [
+          8600,
+          -2390
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-bal1-step",
+        "label": "발코니1-알파룸 외벽 단차",
+        "startMm": [
+          7270,
+          -2390
+        ],
+        "endMm": [
+          8600,
+          -2390
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-east-alpha-top",
+        "label": "알파룸 동측 외벽 (상)",
+        "startMm": [
+          7270,
+          -2390
+        ],
+        "endMm": [
+          7270,
+          -1890
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-east-alpha-window",
+        "label": "알파룸 창호 (1.2×1.14)",
+        "startMm": [
+          7270,
+          -1890
+        ],
+        "endMm": [
+          7270,
+          -690
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-east-alpha-living-pillar",
+        "label": "알파룸-거실 동측 기둥벽",
+        "startMm": [
+          7270,
+          -690
+        ],
+        "endMm": [
+          7270,
+          445
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-east-living-window",
+        "label": "거실 동측 메인 창호 (3.9×2.21)",
+        "startMm": [
+          7270,
+          445
+        ],
+        "endMm": [
+          7270,
+          4345
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-east-living-bottom",
+        "label": "거실 동남측 기둥벽",
+        "startMm": [
+          7270,
+          4345
+        ],
+        "endMm": [
+          7270,
+          5320
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-living-right",
+        "label": "거실 남측 외벽 (우)",
+        "startMm": [
+          6490,
+          5320
+        ],
+        "endMm": [
+          7270,
+          5320
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-living-window",
+        "label": "거실 남측 창호 (2.4×1.59)",
+        "startMm": [
+          4090,
+          5320
+        ],
+        "endMm": [
+          6490,
+          5320
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-south-living-left",
+        "label": "거실 남측 외벽 (좌)",
+        "startMm": [
+          3190,
+          5320
+        ],
+        "endMm": [
+          4090,
+          5320
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-utility-east",
+        "label": "다용도실 동측 외벽",
+        "startMm": [
+          3190,
+          4080
+        ],
+        "endMm": [
+          3190,
+          6300
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-utility-right",
+        "label": "다용도실 남측 외벽 (우)",
+        "startMm": [
+          2030,
+          6300
+        ],
+        "endMm": [
+          3190,
+          6300
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-utility-window",
+        "label": "다용도실 남측 창호 (0.9×1.14)",
+        "startMm": [
+          1130,
+          6300
+        ],
+        "endMm": [
+          2030,
+          6300
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-south-utility-kitchen-pillar",
+        "label": "다용도실-주방 남측 경계벽",
+        "startMm": [
+          -185,
+          6300
+        ],
+        "endMm": [
+          1130,
+          6300
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-kitchen-window",
+        "label": "주방 남측 창호 (1.2×1.14)",
+        "startMm": [
+          -1385,
+          6300
+        ],
+        "endMm": [
+          -185,
+          6300
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-south-kitchen-left",
+        "label": "주방 남측 외벽 (좌)",
+        "startMm": [
+          -2205,
+          6300
+        ],
+        "endMm": [
+          -1385,
+          6300
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-kitchen-west-step",
+        "label": "주방-침실1 서측 단차벽",
+        "startMm": [
+          -2205,
+          5370
+        ],
+        "endMm": [
+          -2205,
+          6300
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-bed1-right",
+        "label": "침실1 남측 외벽 (우)",
+        "startMm": [
+          -2790,
+          5370
+        ],
+        "endMm": [
+          -2205,
+          5370
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-bed1-window",
+        "label": "침실1 남측 창호 (1.8×1.59)",
+        "startMm": [
+          -4590,
+          5370
+        ],
+        "endMm": [
+          -2790,
+          5370
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-south-bed1-bed2-pillar",
+        "label": "침실1-침실2 남측 경계벽",
+        "startMm": [
+          -5900,
+          5370
+        ],
+        "endMm": [
+          -4590,
+          5370
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-south-bed2-window",
+        "label": "침실2 남측 창호 (2.0×1.59)",
+        "startMm": [
+          -7900,
+          5370
+        ],
+        "endMm": [
+          -5900,
+          5370
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "window"
+      },
+      {
+        "id": "ext-south-bed2-left",
+        "label": "침실2 남측 외벽 (좌)",
+        "startMm": [
+          -8600,
+          5370
+        ],
+        "endMm": [
+          -7900,
+          5370
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-west-bed2",
+        "label": "서측 외벽 (침실2)",
+        "startMm": [
+          -8600,
+          1380
+        ],
+        "endMm": [
+          -8600,
+          5370
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-bed2-pd-step",
+        "label": "서측 PD 경계벽 (침실2 상)",
+        "startMm": [
+          -8600,
+          1380
+        ],
+        "endMm": [
+          -6625,
+          1380
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-corridor-west",
+        "label": "복도 서측 마감벽 (PD/EPS 경계)",
+        "startMm": [
+          -6625,
+          -5
+        ],
+        "endMm": [
+          -6625,
+          1380
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-eps-step",
+        "label": "EPS-욕실1 경계벽",
+        "startMm": [
+          -6625,
+          -5
+        ],
+        "endMm": [
+          -5245,
+          -5
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-bath1-west",
+        "label": "욕실1 서측 외벽",
+        "startMm": [
+          -5245,
+          -1755
+        ],
+        "endMm": [
+          -5245,
+          -5
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-north-bath1-entrance-left",
+        "label": "욕실1·현관 북측 세대 경계벽 (좌)",
+        "startMm": [
+          -5245,
+          -1755
+        ],
+        "endMm": [
+          -2235,
+          -1755
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-entrance-door",
+        "label": "현관 방화문 (1.05×2.2 FSD)",
+        "startMm": [
+          -2235,
+          -1755
+        ],
+        "endMm": [
+          -1185,
+          -1755
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "start",
+          "swingDir": -1
+        }
+      },
+      {
+        "id": "ext-north-entrance-pantry-right",
+        "label": "현관·팬트리 북측 세대 경계벽 (우)",
+        "startMm": [
+          -1185,
+          -1755
+        ],
+        "endMm": [
+          1395,
+          -1755
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "ext-west-dress-bath2",
+        "label": "드레스룸·욕실2 서측 세대 경계벽",
+        "startMm": [
+          1395,
+          -6300
+        ],
+        "endMm": [
+          1395,
+          -1755
+        ],
+        "thicknessMm": 200,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bed2-bed1",
+        "label": "침실2-침실1 간막이벽",
+        "startMm": [
+          -5390,
+          1380
+        ],
+        "endMm": [
+          -5390,
+          5370
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bed1-kitchen",
+        "label": "침실1-주방 간막이벽",
+        "startMm": [
+          -2205,
+          1380
+        ],
+        "endMm": [
+          -2205,
+          5370
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bed2-north-left",
+        "label": "침실2 북측 벽 (좌)",
+        "startMm": [
+          -6625,
+          1380
+        ],
+        "endMm": [
+          -6390,
+          1380
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bed2-door",
+        "label": "침실2 방문 (0.9×2.27)",
+        "startMm": [
+          -6390,
+          1380
+        ],
+        "endMm": [
+          -5490,
+          1380
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "end",
+          "swingDir": 1
+        }
+      },
+      {
+        "id": "int-bed1-door",
+        "label": "침실1 방문 (0.9×2.27)",
+        "startMm": [
+          -5290,
+          1380
+        ],
+        "endMm": [
+          -4390,
+          1380
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "start",
+          "swingDir": 1
+        }
+      },
+      {
+        "id": "int-bed1-north-right",
+        "label": "침실1 북측 벽 (우)",
+        "startMm": [
+          -4390,
+          1380
+        ],
+        "endMm": [
+          -2205,
+          1380
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bath1-entrance",
+        "label": "욕실1-현관 경계벽",
+        "startMm": [
+          -2710,
+          -1755
+        ],
+        "endMm": [
+          -2710,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bath1-south-left",
+        "label": "욕실1 남측 벽 (좌)",
+        "startMm": [
+          -5245,
+          -5
+        ],
+        "endMm": [
+          -3550,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bath1-door",
+        "label": "욕실1 문 (0.7×2.2 ABS)",
+        "startMm": [
+          -3550,
+          -5
+        ],
+        "endMm": [
+          -2810,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "end",
+          "swingDir": -1
+        }
+      },
+      {
+        "id": "int-entrance-middle-door",
+        "label": "현관-복도 3연동 슬라이딩 중문",
+        "startMm": [
+          -2635,
+          -5
+        ],
+        "endMm": [
+          -745,
+          -5
+        ],
+        "thicknessMm": 120,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "sliding-3",
+          "slideDir": 1
+        }
+      },
+      {
+        "id": "int-entrance-shoe-jamb",
+        "label": "현관 신발장 남측 마감벽",
+        "startMm": [
+          -745,
+          -5
+        ],
+        "endMm": [
+          -5,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-entrance-pantry",
+        "label": "현관-팬트리 경계벽",
+        "startMm": [
+          -5,
+          -1755
+        ],
+        "endMm": [
+          -5,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-pantry-sliding-door",
+        "label": "팬트리 미닫이문",
+        "startMm": [
+          40,
+          -5
+        ],
+        "endMm": [
+          940,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "sliding",
+          "slideDir": 1
+        }
+      },
+      {
+        "id": "int-pantry-south-right",
+        "label": "팬트리 남측 벽 (우)",
+        "startMm": [
+          940,
+          -5
+        ],
+        "endMm": [
+          1885,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-pantry-east-pd",
+        "label": "팬트리-PD 경계벽",
+        "startMm": [
+          1885,
+          -1755
+        ],
+        "endMm": [
+          1885,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-pd-east",
+        "label": "PD 동측 벽 (복도 경계)",
+        "startMm": [
+          2940,
+          -1755
+        ],
+        "endMm": [
+          2940,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-pd-south",
+        "label": "PD 남측 벽",
+        "startMm": [
+          1885,
+          -5
+        ],
+        "endMm": [
+          2940,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-dress-bath2-left",
+        "label": "드레스룸-욕실2 경계벽 (좌)",
+        "startMm": [
+          1395,
+          -3660
+        ],
+        "endMm": [
+          2075,
+          -3660
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bath2-door",
+        "label": "욕실2 문 (드레스룸 진입 · 0.75×2.13 ABS)",
+        "startMm": [
+          2075,
+          -3660
+        ],
+        "endMm": [
+          2825,
+          -3660
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "end",
+          "swingDir": 1
+        }
+      },
+      {
+        "id": "int-dress-bath2-right",
+        "label": "드레스룸-욕실2 경계벽 (우)",
+        "startMm": [
+          2825,
+          -3660
+        ],
+        "endMm": [
+          2925,
+          -3660
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-dress-master-top",
+        "label": "드레스룸-안방 경계벽 (상)",
+        "startMm": [
+          2925,
+          -6300
+        ],
+        "endMm": [
+          2925,
+          -4600
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-dress-master-door",
+        "label": "안방-드레스룸 슬라이딩 도어 (0.9×2.15)",
+        "startMm": [
+          2925,
+          -4600
+        ],
+        "endMm": [
+          2925,
+          -3700
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "sliding",
+          "slideDir": -1
+        }
+      },
+      {
+        "id": "int-bath2-east-solid",
+        "label": "욕실2-안방 경계벽 (막힘)",
+        "startMm": [
+          2925,
+          -3660
+        ],
+        "endMm": [
+          2925,
+          -1755
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-bath2-south",
+        "label": "욕실2 남측 벽",
+        "startMm": [
+          1395,
+          -1755
+        ],
+        "endMm": [
+          2925,
+          -1755
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-living-master-jamb-left",
+        "label": "안방 출입구 좌측 벽",
+        "startMm": [
+          2940,
+          -5
+        ],
+        "endMm": [
+          3110,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-living-master-door",
+        "label": "거실→안방 출입문 (0.9×2.27)",
+        "startMm": [
+          3110,
+          -5
+        ],
+        "endMm": [
+          4010,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "start",
+          "swingDir": -1
+        }
+      },
+      {
+        "id": "int-living-master-jamb-right",
+        "label": "안방 출입구 우측 벽",
+        "startMm": [
+          4010,
+          -5
+        ],
+        "endMm": [
+          4180,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-master-alpha-wall",
+        "label": "안방-알파룸 경계벽",
+        "startMm": [
+          4180,
+          -2390
+        ],
+        "endMm": [
+          7270,
+          -2390
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-alpha-west-door",
+        "label": "알파룸 방문 (0.9×2.27)",
+        "startMm": [
+          4180,
+          -2390
+        ],
+        "endMm": [
+          4180,
+          -1490
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "start",
+          "swingDir": -1
+        }
+      },
+      {
+        "id": "int-alpha-west-wall",
+        "label": "알파룸 서측 벽 (하)",
+        "startMm": [
+          4180,
+          -1490
+        ],
+        "endMm": [
+          4180,
+          -5
+        ],
+        "thicknessMm": 150,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-alpha-living",
+        "label": "알파룸-거실 경계벽",
+        "startMm": [
+          4180,
+          -5
+        ],
+        "endMm": [
+          7270,
+          -5
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-master-ac-wall",
+        "label": "안방-실외기실 경계벽",
+        "startMm": [
+          6780,
+          -6300
+        ],
+        "endMm": [
+          6780,
+          -4175
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-master-bal1-door",
+        "label": "안방-발코니1 슬라이드 샤시 (1.5×2.39)",
+        "startMm": [
+          6780,
+          -4175
+        ],
+        "endMm": [
+          6780,
+          -2675
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "sliding-sash",
+          "slideDir": 1
+        }
+      },
+      {
+        "id": "int-master-bal1-bottom",
+        "label": "안방-발코니1 하단 기둥",
+        "startMm": [
+          6780,
+          -2675
+        ],
+        "endMm": [
+          6780,
+          -2390
+        ],
+        "thicknessMm": 180,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-ac-bal1-left",
+        "label": "실외기실-발코니1 벽 (좌)",
+        "startMm": [
+          6780,
+          -4315
+        ],
+        "endMm": [
+          7340,
+          -4315
+        ],
+        "thicknessMm": 140,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-ac-bal1-door",
+        "label": "실외기실 문 (0.7×2.1)",
+        "startMm": [
+          7340,
+          -4315
+        ],
+        "endMm": [
+          8040,
+          -4315
+        ],
+        "thicknessMm": 140,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "start",
+          "swingDir": 1
+        }
+      },
+      {
+        "id": "int-ac-bal1-right",
+        "label": "실외기실-발코니1 벽 (우)",
+        "startMm": [
+          8040,
+          -4315
+        ],
+        "endMm": [
+          8600,
+          -4315
+        ],
+        "thicknessMm": 140,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-kitchen-utility-top",
+        "label": "주방-다용도실 경계벽 (상)",
+        "startMm": [
+          660,
+          4080
+        ],
+        "endMm": [
+          660,
+          4220
+        ],
+        "thicknessMm": 170,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-utility-west-door",
+        "label": "주방→다용도실 문 (수전 측 · 0.9×2.2 PW)",
+        "startMm": [
+          660,
+          4220
+        ],
+        "endMm": [
+          660,
+          5120
+        ],
+        "thicknessMm": 170,
+        "heightMm": 2350,
+        "type": "door",
+        "door": {
+          "kind": "hinged",
+          "hingeSide": "start",
+          "swingDir": -1
+        }
+      },
+      {
+        "id": "int-kitchen-utility-bottom",
+        "label": "주방-다용도실 경계벽 (하)",
+        "startMm": [
+          660,
+          5120
+        ],
+        "endMm": [
+          660,
+          6300
+        ],
+        "thicknessMm": 170,
+        "heightMm": 2350,
+        "type": "wall"
+      },
+      {
+        "id": "int-utility-north-wall",
+        "label": "다용도실 북측 벽 (막힘)",
+        "startMm": [
+          660,
+          4080
+        ],
+        "endMm": [
+          3190,
+          4080
+        ],
+        "thicknessMm": 160,
+        "heightMm": 2350,
+        "type": "wall"
+      }
+    ]
+  },
+  "items": [
+    {
+      "uid": "init-tv-101b",
+      "catalogId": "lg-oled-77g4",
+      "xMm": 5720,
+      "zMm": 105,
+      "elevationMm": 900,
+      "rotationDeg": 0
+    },
+    {
+      "uid": "init-tvcab-101b",
+      "catalogId": "hanssem-tv-cabinet-2000",
+      "xMm": 5720,
+      "zMm": 300,
+      "rotationDeg": 0
+    },
+    {
+      "uid": "init-sofa-101b",
+      "catalogId": "hanssem-sofa-4p",
+      "xMm": 5430,
+      "zMm": 3860,
+      "rotationDeg": 180,
+      "customSizeMm": {
+        "w": 2650,
+        "d": 1020,
+        "h": 920
+      }
+    },
+    {
+      "uid": "init-coffee-101b",
+      "catalogId": "hanssem-sofa-table",
+      "xMm": 5316,
+      "zMm": 2634,
+      "rotationDeg": 0
+    },
+    {
+      "uid": "init-dining-101b",
+      "catalogId": "hanssem-dining-table-6p",
+      "xMm": 1950,
+      "zMm": 2505,
+      "rotationDeg": 0,
+      "customSizeMm": {
+        "w": 2300,
+        "d": 850,
+        "h": 750
+      }
+    },
+    {
+      "uid": "init-dchair-1",
+      "catalogId": "hanssem-dining-chair",
+      "xMm": 1900,
+      "zMm": 1888,
+      "rotationDeg": 0
+    },
+    {
+      "uid": "init-dchair-2",
+      "catalogId": "hanssem-dining-chair",
+      "xMm": 2635,
+      "zMm": 1888,
+      "rotationDeg": 0
+    },
+    {
+      "uid": "init-dchair-3",
+      "catalogId": "hanssem-dining-chair",
+      "xMm": 1900,
+      "zMm": 3020,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-dchair-4",
+      "catalogId": "hanssem-dining-chair",
+      "xMm": 2635,
+      "zMm": 3020,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-fridge-101b",
+      "catalogId": "lg-dios-fridge-4d",
+      "xMm": -1730,
+      "zMm": 2186,
+      "rotationDeg": 90
+    },
+    {
+      "uid": "init-kimchi-101b",
+      "catalogId": "lg-dios-kimchi-4d",
+      "xMm": -1690,
+      "zMm": 3060,
+      "rotationDeg": 90
+    },
+    {
+      "uid": "init-dishwasher-101b",
+      "catalogId": "lg-dios-dishwasher",
+      "xMm": -100,
+      "zMm": 5820,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-washer-101b",
+      "catalogId": "lg-tromm-washer-25",
+      "xMm": 2640,
+      "zMm": 4720,
+      "rotationDeg": -90
+    },
+    {
+      "uid": "init-dryer-101b",
+      "catalogId": "lg-tromm-dryer-22",
+      "xMm": 2640,
+      "zMm": 5520,
+      "rotationDeg": -90
+    },
+    {
+      "uid": "init-bed-king-101b",
+      "catalogId": "hanssem-bed-king",
+      "xMm": 5445,
+      "zMm": -3560,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-styler-101b",
+      "catalogId": "lg-styler-5",
+      "xMm": 3580,
+      "zMm": 4768,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-bed-single-101b",
+      "catalogId": "hanssem-bed-single",
+      "xMm": -7850,
+      "zMm": 4100,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-desk-bed2-101b",
+      "catalogId": "hanssem-desk-1400",
+      "xMm": -5770,
+      "zMm": 4520,
+      "rotationDeg": 270
+    },
+    {
+      "uid": "init-comp-desk-alpha",
+      "catalogId": "hanssem-computer-desk",
+      "xMm": 5821,
+      "zMm": -1889,
+      "rotationDeg": 180,
+      "customSizeMm": {
+        "w": 1550,
+        "d": 800,
+        "h": 740
+      }
+    },
+    {
+      "uid": "init-comp-chair-alpha",
+      "catalogId": "hanssem-computer-chair",
+      "xMm": 5607,
+      "zMm": -1375,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-shelf-800-alpha",
+      "catalogId": "hanssem-bookshelf-800-3row",
+      "xMm": 5970,
+      "zMm": -260,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "init-shelf-500-alpha",
+      "catalogId": "hanssem-bookshelf-500-2row",
+      "xMm": 3175,
+      "zMm": -2539,
+      "rotationDeg": 90
+    },
+    {
+      "uid": "item-my81ha1w-sfqc9",
+      "catalogId": "hanssem-bookshelf-800-3row",
+      "xMm": 6770,
+      "zMm": -280,
+      "rotationDeg": 180,
+      "locked": false
+    },
+    {
+      "uid": "item-my81hfck-i7x1u",
+      "catalogId": "hanssem-bookshelf-500-2row",
+      "xMm": 3175,
+      "zMm": -2039,
+      "rotationDeg": 90,
+      "locked": false
+    },
+    {
+      "uid": "item-my81x4y5-84cxe",
+      "catalogId": "hanssem-bed-single",
+      "xMm": -2835,
+      "zMm": 4220,
+      "elevationMm": 0,
+      "rotationDeg": 180
+    },
+    {
+      "uid": "item-my81xmez-4zr07",
+      "catalogId": "hanssem-desk-1400",
+      "xMm": -5010,
+      "zMm": 4570,
+      "elevationMm": 0,
+      "rotationDeg": 90
+    },
+    {
+      "uid": "item-my81yi2p-6dsip",
+      "catalogId": "wardrobe-system",
+      "xMm": -3445,
+      "zMm": 1770,
+      "elevationMm": 0,
+      "rotationDeg": 0,
+      "customSizeMm": {
+        "w": 1900,
+        "d": 620,
+        "h": 2200
+      }
+    },
+    {
+      "uid": "item-my81z454-dyb4d",
+      "catalogId": "wardrobe-system",
+      "xMm": -7550,
+      "zMm": 1770,
+      "elevationMm": 0,
+      "rotationDeg": 0,
+      "customSizeMm": {
+        "w": 1900,
+        "d": 620,
+        "h": 2200
+      },
+      "locked": false
+    },
+    {
+      "uid": "item-my81zrll-d45wy",
+      "catalogId": "hanssem-computer-chair",
+      "xMm": -4700,
+      "zMm": 4505,
+      "elevationMm": 0,
+      "rotationDeg": 270
+    },
+    {
+      "uid": "item-my8200uy-f7n24",
+      "catalogId": "hanssem-computer-chair",
+      "xMm": -6100,
+      "zMm": 4505,
+      "elevationMm": 0,
+      "rotationDeg": 90,
+      "locked": false
+    },
+    {
+      "uid": "item-my82cu9c-fuhp9",
+      "catalogId": "hanssem-dining-chair",
+      "xMm": 1265,
+      "zMm": 3020,
+      "rotationDeg": 180,
+      "locked": false
+    },
+    {
+      "uid": "item-my82czg9-ie4wl",
+      "catalogId": "hanssem-dining-chair",
+      "xMm": 1265,
+      "zMm": 1888,
+      "rotationDeg": 0,
+      "locked": false
+    },
+    {
+      "uid": "item-my82oj7c-doc32",
+      "catalogId": "tacx-tarmac-combo",
+      "xMm": 6883,
+      "zMm": -1449,
+      "elevationMm": 0,
+      "rotationDeg": 0
+    },
+    {
+      "uid": "item-my84j0px-5q9tn",
+      "catalogId": "wardrobe-system",
+      "xMm": 4880,
+      "zMm": -5890,
+      "elevationMm": 0,
+      "rotationDeg": 0,
+      "customSizeMm": {
+        "w": 3620,
+        "d": 620,
+        "h": 2200
+      }
+    },
+    {
+      "uid": "item-my84r7yq-f0fb8",
+      "catalogId": "lg-styler-5",
+      "xMm": 4564,
+      "zMm": -387,
+      "rotationDeg": 180,
+      "locked": false
+    }
+  ]
+}
